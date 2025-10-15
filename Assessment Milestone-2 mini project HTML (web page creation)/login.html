@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: white;
+        }
+        table {
+            margin: 50px auto;
+            border-collapse: separate;
+            border-spacing: 10px;
+        }
+        td {
+            font-weight: bold;
+        }
+        input {
+            padding: 5px;
+            width: 150px;
+        }
+        input[type="password"] {
+            letter-spacing: 2px;
+        }
+        input[type="submit"] {
+            background-color: #00BFFF;
+            border: none;
+            padding: 5px 10px;
+            font-weight: bold;
+        }
+        h2 {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h2>Account Login</h2>
+    <form>
+        <table>
+            <tr>
+                <td>User Name:</td>
+                <td><input type="text" maxlength="8" required></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" maxlength="8" required></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Login"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
+
